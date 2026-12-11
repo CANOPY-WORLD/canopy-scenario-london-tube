@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "canopy.scenario-data",
+  "title": "London Tube",
+  "scenario_id": "london_tube",
+  "canopy": "https://github.com/CANOPY-WORLD/canopy",
+  "viewer_url": "https://canopy-world.github.io/canopy/viewer/3d/",
+  "snapshots": [
+    {
+      "id": "london-tube-single-entry-006",
+      "manifest": "snapshots/london-tube-single-entry-006/manifest.json",
+      "sha256": "24cafe14a302be2437ed7ca73c47bb99509f16b92b6ae6f867306f3b1c94e897",
+      "bytes": 77010564,
+      "files": 436
+    }
+  ]
+}
