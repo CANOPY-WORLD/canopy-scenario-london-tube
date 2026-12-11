@@ -8,7 +8,9 @@ Surface context follows CANOPY London. UK terrain data © Environment Agency cop
 
 ## Run the page locally
 
-Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. Use a browser with WebGL 2 and gzip DecompressionStream support. The page loads the historical presentation modules and styles from the published upstream tour. That runtime is an online dependency and may change independently of this data snapshot. Network, model and replay requests resolve against the local snapshot. The historical corridor-tools interface remains available in the [source presentation](https://srst-by722.github.io/london-tube-walk-preview/tour/).
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. Use a browser with WebGL 2 and gzip DecompressionStream support. The page loads the historical presentation modules and styles from the published upstream tour. That runtime is an online dependency and may change independently of this data snapshot. Tube network, train models and passenger replays resolve against the local snapshot. The overview also draws the [Imperial Corridor](https://github.com/CANOPY-WORLD/canopy-scenario-imperial-corridor-8km) street lanes and buildings. Its [surface profile](viewer/surface.json) pins each external file by path, stored size and SHA-256. Street lane heights and terrain-draped buildings share the original corridor coordinate frame. The cutaway keeps the rail network visible through the city.
+
+The site ships a copy of the shared CANOPY surface module alongside its profile. The historical corridor-tools interface remains available in the [source presentation](https://srst-by722.github.io/london-tube-walk-preview/tour/).
 
 ## Verify the snapshot
 

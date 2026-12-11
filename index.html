@@ -8,7 +8,14 @@
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="https://srst-by722.github.io/london-tube-walk-preview/tour/style.css">
   <script type="importmap">
-    {"imports":{"three":"https://srst-by722.github.io/london-tube-walk-preview/tour/vendor/build/three.module.js","three/addons/":"https://srst-by722.github.io/london-tube-walk-preview/tour/vendor/examples/jsm/"}}
+    {
+      "imports": {
+        "three": "https://srst-by722.github.io/london-tube-walk-preview/tour/vendor/build/three.module.js",
+        "three/addons/": "https://srst-by722.github.io/london-tube-walk-preview/tour/vendor/examples/jsm/",
+        "tube/rail-overview": "https://srst-by722.github.io/london-tube-walk-preview/tour/line-overview.js",
+        "https://srst-by722.github.io/london-tube-walk-preview/tour/line-overview.js?v=explore1": "../../../viewer/tube-surface.mjs"
+      }
+    }
   </script>
 </head>
 <body>
@@ -34,6 +41,7 @@
       </div>
       <output id="route-note" aria-live="polite"></output>
       <nav id="views" aria-label="Passenger views"><button id="follow" disabled>Follow the train</button></nav>
+      <p id="surface-status" role="status"></p>
       <small>Modelled stations, services and journeys · <a href="../ATTRIBUTION.md">Sources</a></small>
     </section>
   </header>
