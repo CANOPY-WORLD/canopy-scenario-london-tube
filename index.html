@@ -1,1 +1,61 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>london_tube scenario data</title><h1>london_tube scenario data</h1><p>Shared Viewer integration is in preparation.</p><p><a href="https://canopy-world.github.io/canopy/viewer/3d/">Open the shared CANOPY Viewer</a></p></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London Tube · CANOPY</title>
+  <base href="./snapshots/london-tube-single-entry-006/tour/">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="https://srst-by722.github.io/london-tube-walk-preview/tour/style.css">
+  <script type="importmap">
+    {"imports":{"three":"https://srst-by722.github.io/london-tube-walk-preview/tour/vendor/build/three.module.js","three/addons/":"https://srst-by722.github.io/london-tube-walk-preview/tour/vendor/examples/jsm/"}}
+  </script>
+</head>
+<body>
+  <main id="map" aria-label="Interactive London Underground network"></main>
+  <span id="journey-marker" role="img" aria-label="Passenger" hidden></span>
+  <header id="tools">
+    <button id="hide" aria-controls="card">Hide</button>
+    <section id="card">
+      <h1>London Tube</h1>
+      <div id="lines" aria-label="Highlight a line"></div>
+      <input id="search" type="search" aria-label="Find a station" placeholder="Find a station…" autocomplete="off">
+      <div id="matches" aria-label="Station matches" hidden></div>
+      <select id="station" aria-label="Station" disabled><option value="">Network overview</option></select>
+      <label id="sub" hidden>Platform <select id="platform"></select></label>
+      <div id="browse-target" class="browse-target" hidden>
+        <div id="faces" role="group" aria-label="Choose platform"></div>
+        <button id="station-go" aria-label="Go to selected platform" disabled>Go</button>
+      </div>
+      <div class="route-fields">
+        <label for="from">From<select id="from"></select></label>
+        <label for="destination">To<select id="destination"></select></label>
+        <button id="start-journey" disabled>Start journey</button>
+      </div>
+      <output id="route-note" aria-live="polite"></output>
+      <nav id="views" aria-label="Passenger views"><button id="follow" disabled>Follow the train</button></nav>
+      <small>Modelled stations, services and journeys · <a href="../ATTRIBUTION.md">Sources</a></small>
+    </section>
+  </header>
+  <aside id="itinerary" aria-label="Passenger itinerary">
+    <button id="itinerary-toggle" aria-controls="itinerary-stops" aria-expanded="true">
+      <span class="journey-summary">Journey</span><span class="chevron" aria-hidden="true"></span>
+    </button>
+    <output class="journey-current" aria-live="polite"></output>
+    <div id="itinerary-stops" class="itinerary-body"></div>
+  </aside>
+  <footer><div class="playback">
+    <button id="play" disabled>Play</button><span id="speed" aria-label="Five times playback speed">5×</span>
+    <output id="clock"></output>
+  </div></footer>
+  <output id="status" role="status">Loading London Tube…</output>
+  <noscript>Enable JavaScript to explore London Tube.</noscript>
+  <script type="module">
+    try {
+      await import('https://srst-by722.github.io/london-tube-walk-preview/tour/viewer.js');
+    } catch (error) {
+      document.getElementById('status').textContent = 'Unable to open London Tube. Check your connection and WebGL support, then reload. ' + error.message;
+    }
+  </script>
+</body>
+</html>

@@ -1,10 +1,14 @@
 # london_tube scenario data
 
-Historical export from [the published source revision](https://github.com/SRST-by722/london-tube-walk-preview/tree/57f0d341270199a05de1373271496bb1787a0a83). This scenario is awaiting shared Viewer integration.
+Historical export from [the published source revision](https://github.com/SRST-by722/london-tube-walk-preview/tree/57f0d341270199a05de1373271496bb1787a0a83). The [standalone London Tube page](https://canopy-world.github.io/canopy-scenario-london-tube/) opens the interactive network. Select a station and platform, or choose two stations to replay an illustrative passenger journey.
 
 Public availability does not grant a new blanket license: retain each source's notices and usage restrictions. Geometry derived from OpenStreetMap is © OpenStreetMap contributors and remains subject to the [Open Database Licence](https://www.openstreetmap.org/copyright).
 
 Surface context follows CANOPY London. UK terrain data © Environment Agency copyright and/or database right 2015. The timetable contains public sector information from the Department for Transport's Bus Open Data Service under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). BoHan and the CANOPY group produced the representative station geometry and illustrative journeys. Timetable adjustments, vehicle positions and passenger motions are model outputs. The source notice is in the [published release](https://github.com/SRST-by722/london-tube-walk-preview/blob/57f0d341270199a05de1373271496bb1787a0a83/tour/sources.html).
+
+## Run the page locally
+
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/`. Use a browser with WebGL 2 and gzip DecompressionStream support. The page loads the historical presentation modules and styles from the published upstream tour. That runtime is an online dependency and may change independently of this data snapshot. Network, model and replay requests resolve against the local snapshot. The historical corridor-tools interface remains available in the [source presentation](https://srst-by722.github.io/london-tube-walk-preview/tour/).
 
 ## Verify the snapshot
 
@@ -12,7 +16,7 @@ Run `python3 tools/check_data.py` with Python 3.9 or newer. The catalog gives th
 
 ## How this scenario was produced
 
-The sources below refer to the published London Tube single-entry release at `57f0d341270199a05de1373271496bb1787a0a83`, station geometry revision 174, and its corrected passenger replay. The files describe historical assets for import into a proposed `london_tube` scenario. No registered Canopy Method generated this release. The candidate refers to the [registry at 6d0cbfc](https://github.com/CANOPY-WORLD/canopy/tree/6d0cbfc0b7e5a00495a8ef0c1c317c90213976ad/model/src/canopy/models/specs) and the [scenario guide at 19250671](https://github.com/CANOPY-WORLD/canopy-scenario-guide/tree/19250671b00faaeb010a25b2fa66d251663e57b8/docs).
+The sources below refer to the published London Tube single-entry release at `57f0d341270199a05de1373271496bb1787a0a83`, station geometry revision 174, and its corrected passenger replay. The standalone `london_tube` presentation reads these historical assets. No registered Canopy Method generated this release. The candidate refers to the [registry at 6d0cbfc](https://github.com/CANOPY-WORLD/canopy/tree/6d0cbfc0b7e5a00495a8ef0c1c317c90213976ad/model/src/canopy/models/specs) and the [scenario guide at 19250671](https://github.com/CANOPY-WORLD/canopy-scenario-guide/tree/19250671b00faaeb010a25b2fa66d251663e57b8/docs).
 
 ## Scope and inputs
 
@@ -47,7 +51,7 @@ For a walking leg of polyline length L metres and duration Δt seconds, speed is
 
 ## Relationship to the London scenario
 
-Changes #37 and #38 already integrated 53 stations into London. An independent Tube scenario describes network/service time, station visits and passenger journeys. Compare the proposed payloads against London's pinned distribution inventory by content hash and record both shared bytes and changed records. The current contract resolves Asset references within a single scenario. Bind a Tube-owned descriptor to reviewed bytes and record their exact upstream identity wherever reuse is necessary. Keep the standalone /tour/ website separate from scenario data packaging. The scenario must use the shared Viewer.
+Changes #37 and #38 already integrated 53 stations into London. An independent Tube scenario describes network/service time, station visits and passenger journeys. Compare the proposed payloads against London's pinned distribution inventory by content hash and record both shared bytes and changed records. The current contract resolves Asset references within a single scenario. Bind a Tube-owned descriptor to reviewed bytes and record their exact upstream identity wherever reuse is necessary. The shared CANOPY catalog opens the independent London Tube page. Its HTML binds the historical presentation to this snapshot.
 
 ## Repository placement and checks
 
