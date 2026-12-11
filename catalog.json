@@ -4,7 +4,7 @@
   "title": "London Tube",
   "scenario_id": "london_tube",
   "canopy": "https://github.com/CANOPY-WORLD/canopy",
-  "viewer_url": "https://canopy-world.github.io/canopy/viewer/3d/",
+  "viewer_url": "https://canopy-world.github.io/canopy-scenario-london-tube/",
   "snapshots": [
     {
       "id": "london-tube-single-entry-006",

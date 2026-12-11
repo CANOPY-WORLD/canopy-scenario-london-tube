@@ -1,0 +1,20 @@
+{
+  "base_url": "https://canopy-world.github.io/canopy-scenario-imperial-corridor-8km/snapshots/london-compact-20261122/",
+  "assets": {
+    "buildings": {
+      "path": "models/buildings.glb.gz",
+      "bytes": 9759945,
+      "sha256": "d911f94a6d12a6a8d73ef93e09fa09bfc22e7a5f71cda0bf80cc84805340e13d"
+    },
+    "streets": {
+      "path": "context/terrain/road-network.json.gz",
+      "bytes": 3805969,
+      "sha256": "81ad941b9990ef7fb1bebe8f2eb30b540e05ceecaa577f7a78b9e74027f056fd"
+    },
+    "terrain": {
+      "path": "context/terrain/terrain.json",
+      "bytes": 3595789,
+      "sha256": "8170b780f2ad7f9bada340e804c53acd0f30dbfe43204f98226b4fd41209677b"
+    }
+  }
+}
